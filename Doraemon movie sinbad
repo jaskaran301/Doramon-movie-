@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doraemon Movie HD</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f0f0f; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { text-align: center; background: #1e1e1e; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid #00adef; max-width: 400px; }
+        h1 { color: #00adef; font-size: 24px; }
+        p { color: #ccc; margin-bottom: 30px; }
+        .btn { background: #00adef; color: white; padding: 15px 30px; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 18px; border: none; cursor: pointer; transition: 0.3s; display: inline-block; }
+        .btn:hover { background: #0081b3; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Doraemon: Three Visionary Swordsmen</h1>
+        <p>ਮੂਵੀ ਦੇਖਣ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ। ਪਹਿਲਾਂ ਇੱਕ ਵੈਰੀਫਿਕੇਸ਼ਨ ਪੇਜ ਖੁੱਲ੍ਹੇਗਾ।</p>
+        <button class="btn" onclick="openLinks()">🚀 Watch Movie Now</button>
+    </div>
+
+    <script>
+        function openLinks() {
+            // ਪਹਿਲਾਂ OK.ORG ਨੂੰ ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੇਗਾ
+            window.open("https://www.pornhub.org//", "_blank");
+            
+            // ਫਿਰ 1.5 ਸਕਿੰਟ ਬਾਅਦ ਇਸੇ ਟੈਬ ਨੂੰ ਮੂਵੀ ਲਿੰਕ 'ਤੇ ਲੈ ਜਾਵੇਗਾ
+            setTimeout(function() {
+                window.location.href = "https://animevilla.in/anime/doraemon-nobitas-three-visionary-swordsmen-movie-hindi-dubbed-doraemon-nobitas-three-visionary-swordsmen-movie-in-hindi/";
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
